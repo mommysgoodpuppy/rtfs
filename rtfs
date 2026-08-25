@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# rtfs — read the fuckin' source (GitHub, from the shell)
+set -euo pipefail
+cd "$(dirname "$0")"
+exec deno run --allow-net --allow-env --allow-read --allow-run=gh cli.ts "$@"

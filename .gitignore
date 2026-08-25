@@ -1,0 +1,12 @@
+# Secrets — never commit these
+.env
+
+# Deno
+.deno/
+vendor/
+
+# Node leftovers (project no longer uses npm)
+node_modules/
+build/
+
+.vscode/
